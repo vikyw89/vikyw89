@@ -1,79 +1,22 @@
-# Viky's Development Portfolio
+<!-- you must be, or you wouldn't have come. -->
 
-<!-- <div align="center">
+<img width="100%" alt="John Tenniel's engraving for Alice's Adventures in Wonderland: Alice, seen from behind in a pinafore, looks up at the Cheshire Cat curled along a bare branch, grinning down at her. Printed beside it: 'But I don't want to go among mad people,' said Alice. 'Oh you can't help that,' said the cat. 'We're all mad here. I'm mad. You're mad.' 'How do you know I'm mad?' asked Alice. 'You must be,' said the cat, 'or you wouldn't have come.'" src="https://github.com/vikyw89/vikyw89/blob/main/cheshire.png?raw=true">
 
-![Header](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+### we're all mad here
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=vikyw89&theme=onedark&hide_border=true)](https://git.io/streak-stats)
+Full-stack by trade, though lately I mostly build things that build things:
+agents, small LLM tooling, and now and then a Rust detour taken for no reason
+I could defend under oath.
 
-</div> -->
+I believe in cheap verification. The type checker is the Caterpillar: it asks
+every value who it is before letting it go any further, and it asks for free.
+The unit tests ask again, less politely. Whatever slips past the pair of them,
+the traces have — begin at the beginning, go on till you come to the end, then
+stop. Full observability, so an agent can find its own way out of the wood
+without having to send for me.
 
-## About Me
+**This way out**
 
-I'm a Full-stack Developer who loves exploring technologies and solving problems.
+[portfolio](https://personal-portfolio-eight-rose.vercel.app/) · [digital garden](https://digital-garden-vikyw89.vercel.app) · [dev.to](https://www.dev.to/vikyw89) · [linkedin](https://www.linkedin.com/in/vikyweb) · [email](mailto:vikyw89@gmail.com) · [coffee](https://www.buymeacoffee.com/vikyw)
 
-![Wrapped 2024](wrapped2024.png)
-
-![Profile Image](image.png)
-
-## Tech Stack 🛠️
-
-<div align="center">
-
-### Languages
-
-[![TypeScript](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org/)
-[![C#](https://skillicons.dev/icons?i=cs)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![Rust](https://skillicons.dev/icons?i=rust)](https://www.rust-lang.org/)
-[![Go](https://skillicons.dev/icons?i=go)](https://golang.org/)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-
-### Frontend
-
-[![React](https://skillicons.dev/icons?i=react)](https://reactjs.org/)
-[![Next.js](https://skillicons.dev/icons?i=nextjs)](https://nextjs.org/)
-[![Framer](https://skillicons.dev/icons?i=framer)](https://www.framer.com/motion/)
-
-### Backend
-
-[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
-[![.NET](https://skillicons.dev/icons?i=dotnet)](https://dotnet.microsoft.com/)
-[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
-[![Express](https://skillicons.dev/icons?i=express)](https://expressjs.com/)
-[![Elysia](https://skillicons.dev/icons?i=elysia)](https://elysiajs.com/)
-[![tRPC](https://skillicons.dev/icons?i=trpc)](https://trpc.io/)
-[![oRPC](https://skillicons.dev/icons?i=orpc)](https://orpc.io/)
-
-### Tools & Build Systems
-
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![Webpack](https://skillicons.dev/icons?i=webpack)](https://webpack.js.org/)
-[![Vite](https://skillicons.dev/icons?i=vite)](https://vitejs.dev/)
-
-### Styling
-
-[![TailwindCSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
-[![Material-UI](https://skillicons.dev/icons?i=materialui)](https://mui.com/)
-
-</div>
-
-## Quick Links 🔗
-
-- 🌐 [Portfolio](http://personal-portfolio-eight-rose.vercel.app/)
-- 📚 [Digital Garden](https://digital-garden-vikyw89.vercel.app)
-- 📧 [vikyw89@gmail.com](mailto:vikyw89@gmail.com)
-
-## Let's Connect 🤝
-
-I'm always open to collaborating on interesting projects that push the boundaries of technology and solve real-world problems. Feel free to reach out if you have an exciting project in mind!
-
-### Socials
-
-<p align="left"> <a href="https://www.dev.to/vikyw89" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /></a> <a href="https://discord.com/users/188556715128520704" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.github.com/vikyw89" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/vikyweb" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
-
-### Badges
-
-### Support Me
-
-<a href="https://www.buymeacoffee.com/vikyw"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+<sub>If I go quiet on a thread, assume only the grin is left.</sub>
